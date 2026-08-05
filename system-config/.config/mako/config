@@ -1,7 +1,8 @@
-default-timeout=3000
+default-timeout=5000
 outer-margin=10
 border-radius=10
 background-color=#262626
+layer=overlay
 
 [mode=do-not-disturb]
 invisible=1
