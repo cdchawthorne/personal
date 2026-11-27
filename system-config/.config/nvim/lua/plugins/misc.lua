@@ -36,7 +36,7 @@ return {
   },
   { "kylechui/nvim-surround", opts = {} },
   {
-    "ggandor/leap.nvim",
+    url = "https://codeberg.org/andyg/leap.nvim",
     keys = {
       { 'f', '<Plug>(leap-forward)', mode = { 'n', 'x' }, },
       { 'F', '<Plug>(leap-backward)', mode = { 'n', 'x' }, },
