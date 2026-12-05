@@ -18,6 +18,7 @@ map('n', 'S', 'm')
 map('n', 'x', ':write<CR>', silent)
 map('n', '<Up>', '<Cmd>.m-2<CR>', silent)
 map('n', '<Down>', '<Cmd>.m+1<CR>', silent)
+map('n', 't', 'g;', silent)
 
 map('n', ']f', '<Cmd>cn<CR>', silent)
 map('n', '[f', '<Cmd>cp<CR>', silent)

@@ -119,13 +119,13 @@ input * xkb_options compose:rwin
 default_border pixel 10
 client.focused #4c7899 #285577 #ffffff #2e9ef4 #1c76b4
 workspace_layout tabbed
-hide_edge_borders --i3 none
+hide_edge_borders --i3 smart
 
 bar {
   swaybar_command waybar
 }
 
-assign [class="^discord$"] 6
+assign [app_id="discord"] 6
 assign [app_id="org.keepassxc.KeePassXC"] 7
 assign [app_id="tidal-hifi"] 8
 

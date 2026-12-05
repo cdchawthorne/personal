@@ -18,7 +18,8 @@ alias d='cd'
 alias c='cd'
 alias dc='cd'
 
-alias gl='git log --branches --oneline --graph'
+alias gl='git log --oneline --graph'
+alias gla='git log --oneline --graph --all'
 alias gls='git log --oneline --graph --first-parent'
 alias gs='git status'
 alias gd='git difftool --extcmd nvim-rdiff'
@@ -130,16 +131,16 @@ function umts {
 function mts {
   umts &> /dev/null
   ping -c1 -W0.5 altair &> /dev/null && sshfs altair:/home/cdchawthorne ~/mnt/altair && echo altair
-  ping -c1 -W0.5 antares &> /dev/null && sshfs antares:/home/cdchawthorne ~/mnt/antares && echo antares
+  ping -c1 -W0.5 cdchawthorne.com &> /dev/null && sshfs spica:/home/cdchawthorne ~/mnt/spica && echo spica
   ping -c1 -W0.5 slate &> /dev/null && sshfs root@slate:/ ~/mnt/slate && echo slate
   ping -c1 -W0.5 b1300 &> /dev/null && sshfs root@b1300:/ ~/mnt/b1300 && echo b1300
 }
 
 function backup {
-  restic -r sftp:zh4398@zh4398.rsync.net:altair backup \
+  restic -r sftp:de5171@de5171.rsync.net:altair backup \
     ~/documents ~/media ~/recreation \
     --exclude ~/media/music/ocremix
-  scp ~/.passwords/passwords.kdbx zh4398@zh4398.rsync.net:
+  scp ~/.passwords/passwords.kdbx de5171@de5171.rsync.net:
 }
 
 alias ccl='(builtin cd "$(git rev-parse --show-toplevel)"; make cargo_clippy cargo_test)'
@@ -194,7 +195,7 @@ function c25_build {
 
   builtin cd ~/work/mediary-system
 
-  make lucid_gw_vhc25_binaries lucid_vers_dev
+  make lucid_gw_vhc25_binaries # lucid_vers_dev
 
   scp target/armv7-unknown-linux-musleabihf/release/mediary alasia:veea-container-32-bit/lucid-files/bin
   scp target/armv7-unknown-linux-musleabihf/release-small/vcc_shell_setup alasia:veea-container-32-bit/lucid-files/bin
